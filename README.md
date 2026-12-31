@@ -17,4 +17,8 @@ Campo minado repaginado como sistema de defesa futurista em neon, jogável no na
 
 O primeiro toque é sempre seguro.
 
+## Ranking
+
+Top 5 por tempo em cada nível, com o menor tempo no topo. Ao vencer e entrar no top 5, você assina com seu nome. O ranking fica salvo no navegador.
+
 Criado por Félix Oliveira & Sexta-feira.
